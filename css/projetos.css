@@ -20,7 +20,7 @@ body.projetos-page {
   justify-content: center;
   min-height: 280px;
   /* Placeholder com a foto da equipe — substitua pelo arquivo original quando disponível */
-  background: #0c1712 url("../assets/fotoejevento.webp") center 35% / cover no-repeat;
+  background: #0c1712 url("../assets/direx_2026.webp") center 35% / cover no-repeat;
   padding: clamp(70px, 10vw, 120px) 20px;
   text-align: center;
 }

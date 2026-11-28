@@ -10,54 +10,6 @@ body.projetos-page {
 }
 
 /* ==========================================================================
-   Hero — Imagem Principal (Placeholder)
-   ========================================================================== */
-.projetos-hero {
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 280px;
-  /* Placeholder com a foto da equipe — substitua pelo arquivo original quando disponível */
-  background: #0c1712 url("../assets/direx_2026.webp") center 35% / cover no-repeat;
-  padding: clamp(70px, 10vw, 120px) 20px;
-  text-align: center;
-}
-
-.projetos-hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    180deg,
-    rgba(8, 16, 11, 0.6) 0%,
-    rgba(8, 16, 11, 0.72) 50%,
-    rgba(6, 14, 9, 0.88) 100%
-  );
-  pointer-events: none;
-}
-
-.projetos-hero-inner {
-  position: relative;
-  z-index: 1;
-  max-width: 840px;
-}
-
-.projetos-hero-title {
-  color: var(--pure-white);
-  font-size: clamp(1.8rem, 1.2rem + 2.2vw, 2.6rem);
-  font-weight: 800;
-  letter-spacing: -0.01em;
-  line-height: 1.25;
-  margin: 0;
-}
-
-.projetos-hero-title .highlight {
-  color: var(--green-bright);
-}
-
-/* ==========================================================================
    Seção de Projetos e Filtros
    ========================================================================== */
 .projetos-section {

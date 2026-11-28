@@ -20,101 +20,123 @@
 
 <body class="blog-page">
 
+    <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
     <site-header data-root="../" data-active="blog"></site-header>
 
-    <section class="blog-intro">
-        <h2 class="intro-title">Explore mais sobre <span class="highlight">tecnologia</span> e <span
-                class="highlight">inovação</span></h2>
-        <input type="text" class="search-bar" placeholder="Buscar artigos...">
-    </section>
+    <main id="main">
 
-    <section class="blog-feature">
-        <h2>Em destaque</h2>
-        <a href="artigo_tablet.html" class="feature-card-link">
-            <article class="feature-card">
-                <div class="featured-overlay"></div>
-                <div class="featured-text">
-                    <h3>Tablets como Cadernos: A Revolução Digital nas Instituições de Ensino</h3>
-                    <p>
-                        Descubra como os tablets estão substituindo os cadernos:
-                        benefícios, desafios e o futuro da educação digital nas escolas e nas universidades.
-                    </p>
+        <!-- HERO — artigo em destaque. Para trocar o destaque, mude o link, os textos e a imagem em background-image -->
+        <section class="page-hero" id="top" style="background-image: url('../assets/tablet.webp')">
+            <div class="container page-hero-inner">
+                <p class="page-hero-kicker">
+                    <strong>Em destaque</strong>
+                    <span>Curiosidades</span>
+                    <span>3 min de leitura</span>
+                </p>
+                <h1 class="page-hero-title">Tablets como cadernos: a revolução digital nas instituições de ensino</h1>
+                <p class="page-hero-text">
+                    Os benefícios, os desafios e o futuro da troca do caderno pelo tablet em escolas e universidades.
+                </p>
+                <div class="hero-actions">
+                    <a href="artigo_tablet.html" class="btn btn-accent">Ler artigo</a>
                 </div>
-            </article>
-        </a>
-    </section>
+            </div>
+        </section>
 
-    <ul class="category-list">
-        <li class="category-item active" data-filter="todos">Todos</li>
-        <li class="category-item" data-filter="engenharia">Engenharia</li>
-        <li class="category-item" data-filter="curiosidades">Curiosidades</li>
-        <li class="category-item" data-filter="sistemas-eletronicos">Sistemas eletrônicos</li>
-    </ul>
-
-    <!-- seçao para postar noticias no blog -->
-    <section class="posts">
-        <article class="post-card" data-category="sistemas-eletronicos">
-            <a href="#" class="post-card-link">
-                <img 
-                    class="post-image" 
-                    src="../assets/image3.webp" 
-                    alt="Máquinas antifurto em uma loja">
-
-                <div class="post-content">
-                    <span class="post-category">Sistemas eletrônicos</span>
-
-                    <h3 class="post-title"> Como funcionam as máquinas antifurto?</h3>
-
-                    <p class="post-summary">resumo </p>
+        <!-- Filtros e busca -->
+        <div class="blog-toolbar">
+            <div class="container blog-toolbar-inner">
+                <div class="category-list" role="group" aria-label="Filtrar por categoria">
+                    <button type="button" class="category-item" data-filter="todos" aria-pressed="true">Todos</button>
+                    <button type="button" class="category-item" data-filter="engenharia" aria-pressed="false">Engenharia</button>
+                    <button type="button" class="category-item" data-filter="curiosidades" aria-pressed="false">Curiosidades</button>
+                    <button type="button" class="category-item" data-filter="sistemas-eletronicos" aria-pressed="false">Sistemas eletrônicos</button>
                 </div>
-            </a>
-        </article>
 
-        <article class="post-card" data-category="curiosidades">
-            <a href="artigo_tablet.html" class="post-card-link">
-                <img
-                    class="post-image"
-                    src = "../assets/tablet.webp"
-                    alt="Pessoa utilizando um tablet">
-
-                <div class="post-content">
-                    <span class="post-category">Curiosidades</span>
-                
-                <h3 class="post-title">
-                    Tablets como cadernos: A revolução digital nas instituições de Ensino</h3>
-            
-                <p class="post-summary">
-                    Descubra como tablets estão transformando o aprendizado em escolas e universidades</p>
+                <div class="search">
+                    <label class="sr-only" for="blog-search">Buscar artigos</label>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+                    </svg>
+                    <input type="search" id="blog-search" class="search-bar" placeholder="Buscar artigos">
                 </div>
-            </a>
-        </article>
-    </section>
+            </div>
+        </div>
 
-    <section class="newsletter" aria-labelledby="newsletter-title">
-        <div class="newsletter-inner">
-            <div class="newsletter-text">
-                <h2 id="newsletter-title">Não perca nenhum conteúdo</h2>
-                <p>Receba nossos artigos e novidades direto no seu e-mail, sem spam.</p>
+        <!-- Lista de artigos -->
+        <section class="container blog-posts" aria-label="Artigos">
+            <p class="posts-count" id="posts-count" aria-live="polite"></p>
+
+            <div class="posts">
+                <article class="post-card" data-category="curiosidades">
+                    <a href="artigo_tablet.html" class="post-card-link">
+                        <div class="post-image-frame">
+                            <img class="post-image" src="../assets/tablet.webp" alt="Pessoa utilizando um tablet" loading="lazy">
+                        </div>
+                        <div class="post-content">
+                            <p class="post-meta">
+                                <span class="post-category">Curiosidades</span>
+                                <span>3 min de leitura</span>
+                            </p>
+                            <h3 class="post-title">Tablets como cadernos: a revolução digital nas instituições de ensino</h3>
+                            <p class="post-summary">Como os tablets estão mudando o jeito de estudar em escolas e universidades.</p>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Artigo ainda não publicado: quando existir, troque o <div> por <a href="..." class="post-card-link"> e "Em breve" pelo tempo de leitura -->
+                <article class="post-card is-upcoming" data-category="sistemas-eletronicos">
+                    <div class="post-card-link">
+                        <div class="post-image-frame">
+                            <img class="post-image" src="../assets/image3.webp" alt="Antenas antifurto na saída de uma loja" loading="lazy">
+                        </div>
+                        <div class="post-content">
+                            <p class="post-meta">
+                                <span class="post-category">Sistemas eletrônicos</span>
+                                <span>Em breve</span>
+                            </p>
+                            <h3 class="post-title">Como funcionam as máquinas antifurto?</h3>
+                            <p class="post-summary">As antenas na porta da loja detectam a etiqueta que não foi desativada no caixa. Veja o circuito por trás do apito.</p>
+                        </div>
+                    </div>
+                </article>
             </div>
 
-            <form class="newsletter-form">
-                <label class="sr-only" for="newsletter-email">Seu e-mail</label>
+            <div class="posts-empty" id="posts-empty" hidden>
+                <h3 id="posts-empty-title">Nenhum artigo encontrado</h3>
+                <p>Tente outra palavra ou volte para todas as categorias.</p>
+                <button type="button" class="posts-clear" id="posts-clear">Limpar busca e filtros</button>
+            </div>
+        </section>
 
-                <input id="newsletter-email" type="email" placeholder="seu@email.com">
+        <section class="newsletter" aria-labelledby="newsletter-title">
+            <div class="container newsletter-inner">
+                <div class="newsletter-text">
+                    <h2 id="newsletter-title">Receba os próximos artigos</h2>
+                    <p>Um e-mail quando sair texto novo. Sem spam.</p>
+                </div>
 
-                <button type="button" class="btn btn-primary">
-                    Inscreva-se
+                <form class="newsletter-form" novalidate>
+                    <label class="sr-only" for="newsletter-email">Seu e-mail</label>
+                    <input id="newsletter-email" type="email" placeholder="seu@email.com" aria-describedby="newsletter-msg">
+                    <button type="submit" class="btn btn-primary">Inscrever</button>
+                    <p class="newsletter-msg" id="newsletter-msg" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <section class="blog-cta">
+            <div class="container blog-cta-inner">
+                <h2>Tem um projeto de eletrônica ou software em mente?</h2>
+                <button type="button" class="btn btn-accent" data-modal-target="diagnostico">
+                    Peça seu diagnóstico gratuito!
                 </button>
-            </form>
-        </div>
-    </section>
+            </div>
+        </section>
 
-    <section class="blog-cta">
-        <h2>Quer saber como podemos ajudar seu projeto?</h2>
-        <button type="button" class="btn btn-accent" data-modal-target="diagnostico">
-    Peça seu diagnóstico gratuito!
-  </button>
-    </section>
+    </main>
+
     <!--pop up whatsapp diagnostico-->
   <dialog id="modal-diagnostico" class="modal-whatsapp">
   <div class="modal-header">

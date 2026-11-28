@@ -500,45 +500,83 @@ whatsapp-btn {
 /* ==========================================================================
    Hero
    ========================================================================== */
-.hero {
+/* Componente único de imagem principal, usado em todas as páginas.
+   Uso: <section class="page-hero" style="background-image: url('../assets/foto.webp')">
+   (a imagem vai direto no HTML para o caminho ser relativo à página)
+   Ajuste o enquadramento com --hero-pos (ex.: "center 20%"). */
+.page-hero {
   position: relative;
+  isolation: isolate;
   overflow: hidden;
-  background: #0c1712 url("../assets/todos_os_membros.jpg") center / cover no-repeat;
-  padding: clamp(90px, 14vw, 160px) 0 clamp(70px, 10vw, 120px);
+  display: flex;
+  align-items: flex-end;
+  min-height: 460px;
+  padding-block: 48px;
+  background-color: #0c1712;
+  background-position: var(--hero-pos, center);
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: var(--pure-white);
 }
 
-.hero::before {
+.page-hero::before {
   content: "";
   position: absolute;
   inset: 0;
+  z-index: -1;
   background: linear-gradient(
     180deg,
-    rgba(6, 12, 8, 0.72) 0%,
-    rgba(8, 15, 10, 0.6) 45%,
-    rgba(6, 12, 8, 0.8) 100%
+    rgba(6, 12, 8, 0.2) 0%,
+    rgba(6, 12, 8, 0.55) 50%,
+    rgba(6, 12, 8, 0.9) 100%
   );
   pointer-events: none;
 }
 
-.hero-inner {
-  position: relative;
-  z-index: 1;
-  max-width: 760px;
+.page-hero-inner {
+  display: grid;
+  justify-items: start;
+  gap: 16px;
 }
 
-.hero-title {
+.page-hero-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 0.92rem;
+}
+
+.page-hero-kicker strong {
   color: var(--pure-white);
-  font-size: clamp(1.9rem, 1.15rem + 3vw, 3rem);
   font-weight: 700;
-  letter-spacing: -0.01em;
-  margin-bottom: 22px;
 }
 
-.hero-text {
-  color: rgba(255, 255, 255, 0.82);
-  font-size: clamp(0.95rem, 0.85rem + 0.4vw, 1.05rem);
-  max-width: 640px;
-  margin-bottom: 34px;
+.page-hero-title {
+  max-width: 22ch;
+  color: var(--pure-white);
+  font-size: clamp(1.75rem, 1.1rem + 2.2vw, 2.75rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.page-hero-text {
+  max-width: 60ch;
+  color: rgba(255, 255, 255, 0.84);
+  font-size: clamp(0.95rem, 0.88rem + 0.3vw, 1.05rem);
+}
+
+.page-hero .hero-actions {
+  margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+  .page-hero {
+    min-height: 380px;
+    padding-block: 32px;
+  }
 }
 
 .hero-highlight {
@@ -638,36 +676,6 @@ whatsapp-btn {
 /* ==========================================================================
    Services
    ========================================================================== */
-.services {
-  position: relative;
-  overflow: hidden;
-  background: #0c1712 url("../assets/imersao.webp") center / cover no-repeat;
-  padding: 84px 20px;
-  display: flex;
-  justify-content: center;
-}
-
-.services-title {
-  width: 100%;
-  max-width: 1017px;
-  margin: 0 auto;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-}
-
-.services-h1 {
-  font-family: 'IBM Plex Sans', sans-serif;
-  font-weight: 700;
-  font-style: normal;
-  font-size: 48px;
-  line-height: 1.1;
-  letter-spacing: -0.02em;
-  text-align: center;
-  color: #ffffff;
-}
-
 .services-grid {
   width: 100%;
   max-width: 1440px;

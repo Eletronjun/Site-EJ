@@ -1,56 +1,6 @@
 /* EletronJun — Sobre Nós
    Estilos específicos desta página.*/
 
-/* Hero — foto da equipe */
-.sobre-hero {
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  align-items: flex-end;
-  min-height: 440px;
-  /* Placeholder — troque pela foto da equipe quando você enviar o arquivo */
-  background: #0c1712 url("../assets/fotoejevento.webp") center 20% / cover no-repeat;
-  padding: clamp(60px, 9vw, 100px) 0 56px;
-}
-
-.sobre-hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    180deg,
-    rgba(6, 12, 8, 0.3) 0%,
-    rgba(6, 12, 8, 0.55) 55%,
-    rgba(6, 12, 8, 0.88) 100%
-  );
-  pointer-events: none;
-}
-
-.sobre-hero-inner {
-  position: relative;
-  z-index: 1;
-  max-width: 780px;
-}
-
-.sobre-hero-title {
-  color: var(--pure-white, #ffffff);
-  font-size: clamp(1.5rem, 1rem + 2.4vw, 2.3rem);
-  font-weight: 700;
-  letter-spacing: -0.01em;
-  margin-bottom: 16px;
-}
-
-.sobre-hero-text {
-  color: rgba(255, 255, 255, 0.85);
-  font-size: clamp(0.9rem, 0.82rem + 0.3vw, 1rem);
-}
-
-.sobre-hero-em {
-  color: var(--green-bright);
-  font-style: normal;
-  font-weight: 500;
-}
-
 /* Nossa História */
 .history {
   padding: 84px 0 64px;
@@ -226,10 +176,6 @@
 
 
 @media (max-width: 768px) {
-  .sobre-hero {
-    min-height: 340px;
-  }
-
   .history {
     padding: 64px 0 48px;
   }

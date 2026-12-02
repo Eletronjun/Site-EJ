@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" width="100%" height="100%">
+  <defs>
+    <style>
+      600&amp;display=swap');
+      .zenit-title {
+        font-family: 'Montserrat', 'Gotham', 'Helvetica Neue', sans-serif;
+        font-size: 155px;
+        font-weight: 600;
+        fill: #4A4A4A;
+        letter-spacing: 38px;
+      }
+      .zenit-sub {
+        font-family: 'Montserrat', 'Gotham', 'Helvetica Neue', sans-serif;
+        font-size: 56px;
+        font-weight: 500;
+        fill: #4A4A4A;
+        letter-spacing: 14px;
+      }
+    </style>
+  </defs>
+
+  
+  <g fill="#004A8F">
+    <circle cx="160" cy="82" r="21" />
+    <ellipse cx="160" cy="82" rx="48" ry="12" transform="rotate(-32 160 82)" fill="none" stroke="#004A8F" stroke-width="6.5" />
+    <circle cx="212" cy="96" r="9" />
+  </g>
+
+  
+  <g fill="#D92743">
+    <path d="M98,136 Q98,150 112,150 Q98,150 98,164 Q98,150 84,150 Q98,150 98,136 Z" />
+    <path d="M168,136 Q168,147 179,147 Q168,147 168,158 Q168,147 157,147 Q168,147 168,136 Z" />
+    <path d="M132,172 Q132,189 149,189 Q132,189 132,206 Q132,189 115,189 Q132,189 132,172 Z" />
+  </g>
+
+  
+  <g fill="#D92743">
+    <path d="M674,64 Q674,82 692,82 Q674,82 674,100 Q674,82 656,82 Q674,82 674,64 Z" />
+    <path d="M624,136 Q624,146 634,146 Q624,146 624,156 Q624,146 614,146 Q624,146 624,136 Z" />
+    <path d="M674,134 Q674,146 686,146 Q674,146 674,158 Q674,146 662,146 Q674,146 674,134 Z" />
+    <path d="M720,136 Q720,146 730,146 Q720,146 720,156 Q720,146 710,146 Q720,146 720,136 Z" />
+    <path d="M674,182 Q674,199 691,199 Q674,199 674,216 Q674,199 657,199 Q674,199 674,182 Z" />
+  </g>
+
+  
+  <g stroke="#004A8F" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
+    
+    <path d="M322,125 L335,34 L358,28 L385,78 Z" fill="#FFFFFF" />
+    
+    <path d="M298,158 C295,132 325,118 352,122 L330,165 Z" fill="#FFFFFF" />
+    
+    <path d="M202,216 C192,202 222,175 312,145 C375,78 468,14 522,14 C554,14 565,52 548,132 C595,168 625,198 614,216 C605,228 552,222 486,216 C472,248 432,262 396,246 C355,268 302,256 294,224 C236,226 208,224 202,216 Z" fill="#FFFFFF" />
+    
+    <path d="M235,204 C285,182 365,152 435,98 C482,62 518,42 534,46 C546,50 538,95 524,144 C562,172 586,194 580,202 C572,208 518,198 464,196 C452,222 424,230 398,218 C362,236 322,226 316,204 C272,206 242,208 235,204 Z" fill="#004A8F" stroke="none" />
+    
+    <path d="M464,62 L492,44" stroke="#004A8F" stroke-width="8" />
+  </g>
+
+  
+  <text x="418" y="455" text-anchor="middle" class="zenit-title">ZENIT</text>
+  <text x="407" y="545" text-anchor="middle" class="zenit-sub">AEROSPACE</text>
+</svg>

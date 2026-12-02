@@ -579,23 +579,10 @@ whatsapp-btn {
   }
 }
 
-/* Variante para fotos de equipe: evita zoom excessivo e upscaling em telas largas */
+/* Variante para fotos de equipe: mantém enquadramento amplo sem embaçar as laterais */
 .page-hero--photo {
-  min-height: clamp(480px, 44vw, 620px);
+  min-height: clamp(500px, 46vw, 660px);
   background-size: 0 0;
-}
-
-.page-hero--photo::after {
-  content: "";
-  position: absolute;
-  inset: -24px;
-  z-index: -3;
-  background-image: inherit;
-  background-position: var(--hero-pos, center);
-  background-size: cover;
-  background-repeat: no-repeat;
-  filter: blur(22px) brightness(0.42);
-  pointer-events: none;
 }
 
 .page-hero--photo::before {
@@ -610,21 +597,13 @@ whatsapp-btn {
 .page-hero-media {
   position: absolute;
   inset: 0;
-  margin-inline: auto;
-  width: min(100%, 1024px);
+  width: 100%;
   z-index: -2;
   background-image: inherit;
   background-position: var(--hero-pos, center);
   background-size: cover;
   background-repeat: no-repeat;
   pointer-events: none;
-}
-
-@media (min-width: 1025px) {
-  .page-hero-media {
-    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 9%, #000 91%, transparent 100%);
-    mask-image: linear-gradient(90deg, transparent 0%, #000 9%, #000 91%, transparent 100%);
-  }
 }
 
 @media (max-width: 768px) {
@@ -641,8 +620,7 @@ whatsapp-btn {
     background-color: #0c1712;
   }
 
-  .page-hero--mobile-split::before,
-  .page-hero--mobile-split::after {
+  .page-hero--mobile-split::before {
     display: none;
   }
 

@@ -629,7 +629,7 @@ whatsapp-btn {
     inset: auto;
     z-index: auto;
     width: 100%;
-    aspect-ratio: 3 / 2;
+    aspect-ratio: 16 / 9;
     background-position: center;
   }
 
@@ -1697,7 +1697,6 @@ dialog.modal-whatsapp::backdrop {
    Cor primária no Dark Mode: #298000
    ========================================================================== */
 
-[data-theme="dark"] .feature,
 [data-theme="dark"] .testimonial-card,
 [data-theme="dark"] .mvv-box,
 [data-theme="dark"] .filter-btn,
@@ -1823,7 +1822,6 @@ dialog.modal-whatsapp::backdrop {
 
 /* Regras espelho para prefers-color-scheme quando sem override de data-theme */
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .feature,
   :root:not([data-theme="light"]) .testimonial-card,
   :root:not([data-theme="light"]) .mvv-box,
   :root:not([data-theme="light"]) .filter-btn,

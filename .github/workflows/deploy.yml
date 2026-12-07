@@ -11,8 +11,25 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  validate:
+    name: Validar HTML, CSS e JS
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar código do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validar HTML, CSS e JavaScript
+        run: node scripts/check-site.mjs
+
   deploy:
     name: Enviar arquivos via FTP
+    needs: validate
     runs-on: ubuntu-latest
 
     steps:
@@ -32,6 +49,7 @@ jobs:
             **/.git*
             **/.git*/**
             .github/**
+            scripts/**
             README.md
             LICENSE
             cgi-bin/**
